@@ -1,5 +1,5 @@
 {
-  "name": "my-demo-app",
+  "name": ${{ .values.name }},
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -15,7 +15,7 @@
   },
   "type": "module",
   "keywords": [],
-  "author": "",
+  "author": ${{ .values.owner }},
   "license": "ISC",
   "dependencies": {
     "express": "^4.21.2"
