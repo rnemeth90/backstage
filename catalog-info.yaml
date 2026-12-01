@@ -1,12 +1,8 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: "my-demo-app"
-  annotations:
-    github.com/project-slug: <your-github-username-here>/my-demo-app
+  name: ${{ .values.name | dump }}
 spec:
   type: service
-  owner: user:default/guest
+  owner: ${{ .values.owner }}
   lifecycle: experimental
-  dependsOn: 
-    - "resource:my-demo-app-ec2"
